@@ -39,7 +39,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - name: Allow the NixOS test driver to use KVM
         run: sudo chmod a+rw /dev/kvm
       - name: Test NixOS modules, subscriptions, TUN and DNS routing
